@@ -1,0 +1,88 @@
+{
+ "name": "midnight_loiter",
+ "title": "Person lingering at the gate after midnight",
+ "description": "A person stands at the main gate for 90 s at midnight. No single frame is alarming; the dwell time is.",
+ "config": {},
+ "telemetry": [
+  {
+   "time": "00:00:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 100.0
+  },
+  {
+   "time": "00:00:30",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 99.5
+  },
+  {
+   "time": "00:01:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 99.0
+  },
+  {
+   "time": "00:01:30",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 98.5
+  },
+  {
+   "time": "00:02:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 98.0
+  },
+  {
+   "time": "00:02:30",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 97.5
+  },
+  {
+   "time": "00:03:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 97.0
+  },
+  {
+   "time": "00:03:30",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 97.0
+  }
+ ],
+ "frames": [
+  {
+   "time": "00:00:00",
+   "text": "Person standing near the main gate"
+  },
+  {
+   "time": "00:00:30",
+   "text": "Person standing near the main gate"
+  },
+  {
+   "time": "00:01:00",
+   "text": "Person standing near the main gate"
+  },
+  {
+   "time": "00:01:30",
+   "text": "Person standing near the main gate"
+  },
+  {
+   "time": "00:02:00",
+   "text": "Driveway empty"
+  }
+ ],
+ "expected": [
+  {
+   "rule": "night_presence",
+   "time": "00:00"
+  },
+  {
+   "rule": "loitering",
+   "time": "00:01"
+  }
+ ]
+}

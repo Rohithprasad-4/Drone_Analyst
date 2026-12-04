@@ -1,0 +1,74 @@
+{
+ "name": "telemetry_faults",
+ "title": "Drone health: battery, altitude and a datalink gap",
+ "description": "No video content at all; the drone's own telemetry raises the alerts.",
+ "config": {},
+ "telemetry": [
+  {
+   "time": "10:00:00",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 40
+  },
+  {
+   "time": "10:01:00",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 30
+  },
+  {
+   "time": "10:02:00",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 24
+  },
+  {
+   "time": "10:03:00",
+   "location": "garage",
+   "altitude": 135,
+   "battery": 22
+  },
+  {
+   "time": "10:04:00",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 21
+  },
+  {
+   "time": "10:14:00",
+   "location": "backyard",
+   "altitude": 30,
+   "battery": 12
+  },
+  {
+   "time": "10:15:00",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 11
+  }
+ ],
+ "frames": [
+  {
+   "time": "10:00:00",
+   "text": "Driveway empty"
+  }
+ ],
+ "expected": [
+  {
+   "rule": "low_battery",
+   "time": "10:02"
+  },
+  {
+   "rule": "altitude_high",
+   "time": "10:03"
+  },
+  {
+   "rule": "telemetry_gap",
+   "time": "10:14"
+  },
+  {
+   "rule": "low_battery",
+   "time": "10:14"
+  }
+ ]
+}

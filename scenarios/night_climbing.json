@@ -1,0 +1,122 @@
+{
+ "name": "night_climbing",
+ "title": "Masked person climbing the fence at night",
+ "description": "One frame trips four different rules; each is a separate alert with its own recommendation.",
+ "config": {},
+ "telemetry": [
+  {
+   "time": "02:07:30",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 100.0
+  },
+  {
+   "time": "02:08:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 100.0
+  },
+  {
+   "time": "02:08:30",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 99.5
+  },
+  {
+   "time": "02:09:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 99.0
+  },
+  {
+   "time": "02:09:30",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 98.5
+  },
+  {
+   "time": "02:10:00",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 98.0
+  },
+  {
+   "time": "02:10:30",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 97.5
+  },
+  {
+   "time": "02:11:00",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 97.0
+  },
+  {
+   "time": "02:11:30",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 96.5
+  },
+  {
+   "time": "02:12:00",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 96.0
+  },
+  {
+   "time": "02:12:30",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 95.5
+  },
+  {
+   "time": "02:13:00",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 95.0
+  },
+  {
+   "time": "02:13:30",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 94.5
+  },
+  {
+   "time": "02:14:00",
+   "location": "backyard",
+   "altitude": 30,
+   "battery": 94.0
+  },
+  {
+   "time": "02:14:30",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 94.0
+  }
+ ],
+ "frames": [
+  {
+   "time": "02:10:00",
+   "text": "Masked person climbing the fence"
+  }
+ ],
+ "expected": [
+  {
+   "rule": "night_presence",
+   "time": "02:10"
+  },
+  {
+   "rule": "restricted_zone",
+   "time": "02:10"
+  },
+  {
+   "rule": "suspicious_descriptor",
+   "time": "02:10"
+  },
+  {
+   "rule": "intrusion_behaviour",
+   "time": "02:10"
+  }
+ ]
+}

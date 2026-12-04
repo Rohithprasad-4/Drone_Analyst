@@ -1,0 +1,1321 @@
+{
+ "summary": {
+  "frames": 57,
+  "exact_frames": 47,
+  "exact_rate": 0.825,
+  "detection_precision": 0.873,
+  "detection_recall": 0.857,
+  "detection_f1": 0.865,
+  "silent_errors": 7,
+  "wrong_but_flagged": 3,
+  "by_category": {
+   "canonical": {
+    "frames": 10,
+    "exact": 10,
+    "flagged_wrong": 0,
+    "silent_errors": 0
+   },
+   "word order": {
+    "frames": 11,
+    "exact": 9,
+    "flagged_wrong": 0,
+    "silent_errors": 2
+   },
+   "synonyms": {
+    "frames": 14,
+    "exact": 11,
+    "flagged_wrong": 3,
+    "silent_errors": 0
+   },
+   "distractors": {
+    "frames": 10,
+    "exact": 9,
+    "flagged_wrong": 0,
+    "silent_errors": 1
+   },
+   "realistic captions": {
+    "frames": 12,
+    "exact": 8,
+    "flagged_wrong": 0,
+    "silent_errors": 4
+   }
+  }
+ },
+ "cases": [
+  {
+   "category": "canonical",
+   "text": "Frame 3: red car at driveway",
+   "truth": [
+    [
+     "car",
+     "red",
+     "driveway",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "car",
+     "red",
+     "driveway",
+     null
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "canonical",
+   "text": "Person standing near the garage",
+   "truth": [
+    [
+     "person",
+     null,
+     "garage",
+     "standing"
+    ]
+   ],
+   "predicted": [
+    [
+     "person",
+     null,
+     "garage",
+     "standing"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "canonical",
+   "text": "Blue Ford F150 parked at garage",
+   "truth": [
+    [
+     "truck",
+     "blue",
+     "garage",
+     "parked"
+    ]
+   ],
+   "predicted": [
+    [
+     "truck",
+     "blue",
+     "garage",
+     "parked"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "canonical",
+   "text": "A white van enters the main gate",
+   "truth": [
+    [
+     "van",
+     "white",
+     "main gate",
+     "enters"
+    ]
+   ],
+   "predicted": [
+    [
+     "van",
+     "white",
+     "main gate",
+     "enters"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "canonical",
+   "text": "Two people walking along the fence line",
+   "truth": [
+    [
+     "person",
+     null,
+     "fence line",
+     "walking"
+    ]
+   ],
+   "predicted": [
+    [
+     "person",
+     null,
+     "fence line",
+     "walking"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "canonical",
+   "text": "Black SUV leaving the parking lot",
+   "truth": [
+    [
+     "suv",
+     "black",
+     "parking lot",
+     "exits"
+    ]
+   ],
+   "predicted": [
+    [
+     "suv",
+     "black",
+     "parking lot",
+     "exits"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "canonical",
+   "text": "Dog near the mailbox",
+   "truth": [
+    [
+     "dog",
+     null,
+     "mailbox",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "dog",
+     null,
+     "mailbox",
+     null
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "canonical",
+   "text": "Person climbing the fence",
+   "truth": [
+    [
+     "person",
+     null,
+     "fence line",
+     "climbing"
+    ]
+   ],
+   "predicted": [
+    [
+     "person",
+     null,
+     "fence line",
+     "climbing"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "canonical",
+   "text": "Smoke near the garage",
+   "truth": [
+    [
+     "smoke",
+     null,
+     "garage",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "smoke",
+     null,
+     "garage",
+     null
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "canonical",
+   "text": "Delivery man carrying a package to the front door",
+   "truth": [
+    [
+     "person",
+     null,
+     "front door",
+     "carrying"
+    ],
+    [
+     "package",
+     null,
+     "front door",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "package",
+     null,
+     "front door",
+     null
+    ],
+    [
+     "person",
+     null,
+     "front door",
+     "carrying"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "word order",
+   "text": "At the main gate, a person is loitering",
+   "truth": [
+    [
+     "person",
+     null,
+     "main gate",
+     "loitering"
+    ]
+   ],
+   "predicted": [
+    [
+     "person",
+     null,
+     "main gate",
+     "loitering"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "word order",
+   "text": "Near the garage there is a parked blue truck",
+   "truth": [
+    [
+     "truck",
+     "blue",
+     "garage",
+     "parked"
+    ]
+   ],
+   "predicted": [
+    [
+     "truck",
+     "blue",
+     "garage",
+     "parked"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "word order",
+   "text": "The blue truck is parked in front of the garage",
+   "truth": [
+    [
+     "truck",
+     "blue",
+     "garage",
+     "parked"
+    ]
+   ],
+   "predicted": [
+    [
+     "truck",
+     "blue",
+     "garage",
+     "parked"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "word order",
+   "text": "There's a man standing by the back door",
+   "truth": [
+    [
+     "person",
+     null,
+     "back door",
+     "standing"
+    ]
+   ],
+   "predicted": [
+    [
+     "person",
+     null,
+     "back door",
+     "standing"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "word order",
+   "text": "Parked at the garage is a red sedan",
+   "truth": [
+    [
+     "car",
+     "red",
+     "garage",
+     "parked"
+    ]
+   ],
+   "predicted": [
+    [
+     "car",
+     "red",
+     "garage",
+     "parked"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "word order",
+   "text": "A white van was seen entering the driveway",
+   "truth": [
+    [
+     "van",
+     "white",
+     "driveway",
+     "enters"
+    ]
+   ],
+   "predicted": [
+    [
+     "van",
+     "white",
+     "driveway",
+     "enters"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "word order",
+   "text": "Blue Ford F150 truck at the main gate leaving",
+   "truth": [
+    [
+     "truck",
+     "blue",
+     "main gate",
+     "exits"
+    ]
+   ],
+   "predicted": [
+    [
+     "truck",
+     "blue",
+     "main gate",
+     "exits"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "word order",
+   "text": "Truck, blue, near the gate",
+   "truth": [
+    [
+     "truck",
+     "blue",
+     "main gate",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "truck",
+     null,
+     "main gate",
+     null
+    ]
+   ],
+   "exact": false,
+   "flagged_unparsed": false,
+   "silent_error": true
+  },
+  {
+   "category": "word order",
+   "text": "The gate has a person standing next to it",
+   "truth": [
+    [
+     "person",
+     null,
+     "main gate",
+     "standing"
+    ]
+   ],
+   "predicted": [
+    [
+     "person",
+     null,
+     "main gate",
+     "standing"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "word order",
+   "text": "A man in a black hoodie is loitering near the side gate",
+   "truth": [
+    [
+     "person",
+     null,
+     "side gate",
+     "loitering"
+    ]
+   ],
+   "predicted": [
+    [
+     "person",
+     null,
+     "side gate",
+     "loitering"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "word order",
+   "text": "Two vehicles: a white van at the gate, a black car at the garage",
+   "truth": [
+    [
+     "van",
+     "white",
+     "main gate",
+     null
+    ],
+    [
+     "car",
+     "black",
+     "garage",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "car",
+     "black",
+     "garage",
+     null
+    ],
+    [
+     "van",
+     "white",
+     "main gate",
+     null
+    ],
+    [
+     "vehicle",
+     null,
+     "main gate",
+     null
+    ]
+   ],
+   "exact": false,
+   "flagged_unparsed": false,
+   "silent_error": true
+  },
+  {
+   "category": "synonyms",
+   "text": "A lorry parked near the loading dock",
+   "truth": [
+    [
+     "truck",
+     null,
+     "loading dock",
+     "parked"
+    ]
+   ],
+   "predicted": [
+    [
+     "truck",
+     null,
+     "loading dock",
+     "parked"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "synonyms",
+   "text": "A motorbike at the gate",
+   "truth": [
+    [
+     "motorcycle",
+     null,
+     "main gate",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "motorcycle",
+     null,
+     "main gate",
+     null
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "synonyms",
+   "text": "A pedestrian crossing the street",
+   "truth": [
+    [
+     "person",
+     null,
+     "street",
+     "walking"
+    ]
+   ],
+   "predicted": [
+    [
+     "person",
+     null,
+     "street",
+     "walking"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "synonyms",
+   "text": "A cyclist near the fence",
+   "truth": [
+    [
+     "person",
+     null,
+     "fence line",
+     null
+    ]
+   ],
+   "predicted": [],
+   "exact": false,
+   "flagged_unparsed": true,
+   "silent_error": false
+  },
+  {
+   "category": "synonyms",
+   "text": "A pickup truck idling in the driveway",
+   "truth": [
+    [
+     "truck",
+     null,
+     "driveway",
+     "parked"
+    ]
+   ],
+   "predicted": [
+    [
+     "truck",
+     null,
+     "driveway",
+     "parked"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "synonyms",
+   "text": "A silver hatchback near the garage",
+   "truth": [
+    [
+     "car",
+     "silver",
+     "garage",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "car",
+     "silver",
+     "garage",
+     null
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "synonyms",
+   "text": "An individual walking past the mailbox",
+   "truth": [
+    [
+     "person",
+     null,
+     "mailbox",
+     "walking"
+    ]
+   ],
+   "predicted": [
+    [
+     "person",
+     null,
+     "mailbox",
+     "walking"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "synonyms",
+   "text": "A raccoon near the shed",
+   "truth": [
+    [
+     "raccoon",
+     null,
+     "shed",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "raccoon",
+     null,
+     "shed",
+     null
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "synonyms",
+   "text": "Someone is walking along the driveway",
+   "truth": [
+    [
+     "person",
+     null,
+     "driveway",
+     "walking"
+    ]
+   ],
+   "predicted": [],
+   "exact": false,
+   "flagged_unparsed": true,
+   "silent_error": false
+  },
+  {
+   "category": "synonyms",
+   "text": "A courier waiting at the front door",
+   "truth": [
+    [
+     "person",
+     null,
+     "front door",
+     "standing"
+    ]
+   ],
+   "predicted": [
+    [
+     "person",
+     null,
+     "front door",
+     "standing"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "synonyms",
+   "text": "A crowd of people at the gate",
+   "truth": [
+    [
+     "person",
+     null,
+     "main gate",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "person",
+     null,
+     "main gate",
+     null
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "synonyms",
+   "text": "A burglar climbing over the back fence",
+   "truth": [
+    [
+     "person",
+     null,
+     "fence line",
+     "climbing"
+    ]
+   ],
+   "predicted": [],
+   "exact": false,
+   "flagged_unparsed": true,
+   "silent_error": false
+  },
+  {
+   "category": "synonyms",
+   "text": "Flames visible at the garage",
+   "truth": [
+    [
+     "fire",
+     null,
+     "garage",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "fire",
+     null,
+     "garage",
+     null
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "synonyms",
+   "text": "A dog and a cat in the garden",
+   "truth": [
+    [
+     "dog",
+     null,
+     "garden",
+     null
+    ],
+    [
+     "cat",
+     null,
+     "garden",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "cat",
+     null,
+     "garden",
+     null
+    ],
+    [
+     "dog",
+     null,
+     "garden",
+     null
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "distractors",
+   "text": "No one is near the gate",
+   "truth": [],
+   "predicted": [],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "distractors",
+   "text": "The gate is closed and the driveway is empty",
+   "truth": [],
+   "predicted": [],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "distractors",
+   "text": "Nothing unusual at the garage",
+   "truth": [],
+   "predicted": [],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "distractors",
+   "text": "A person is not at the gate",
+   "truth": [],
+   "predicted": [
+    [
+     "person",
+     null,
+     "main gate",
+     null
+    ]
+   ],
+   "exact": false,
+   "flagged_unparsed": false,
+   "silent_error": true
+  },
+  {
+   "category": "distractors",
+   "text": "The garage door is open",
+   "truth": [],
+   "predicted": [],
+   "exact": true,
+   "flagged_unparsed": true,
+   "silent_error": false
+  },
+  {
+   "category": "distractors",
+   "text": "The side gate is left open",
+   "truth": [
+    [
+     "gate_open",
+     null,
+     "side gate",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "gate_open",
+     null,
+     "side gate",
+     null
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "distractors",
+   "text": "Gate wide open, no person visible",
+   "truth": [
+    [
+     "gate_open",
+     null,
+     "main gate",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "gate_open",
+     null,
+     "main gate",
+     null
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "distractors",
+   "text": "Car park empty",
+   "truth": [],
+   "predicted": [],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "distractors",
+   "text": "Sign near the gate reads no parking",
+   "truth": [],
+   "predicted": [],
+   "exact": true,
+   "flagged_unparsed": true,
+   "silent_error": false
+  },
+  {
+   "category": "distractors",
+   "text": "A person walks by the car",
+   "truth": [
+    [
+     "person",
+     null,
+     null,
+     "walking"
+    ],
+    [
+     "car",
+     null,
+     null,
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "car",
+     null,
+     null,
+     null
+    ],
+    [
+     "person",
+     null,
+     null,
+     "walking"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "realistic captions",
+   "text": "A figure in dark clothing lurking by the hedge",
+   "truth": [
+    [
+     "person",
+     null,
+     null,
+     "loitering"
+    ]
+   ],
+   "predicted": [
+    [
+     "person",
+     null,
+     null,
+     "loitering"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "realistic captions",
+   "text": "Under the porch light, a delivery driver drops a parcel at the front door",
+   "truth": [
+    [
+     "person",
+     null,
+     "front door",
+     null
+    ],
+    [
+     "package",
+     null,
+     "front door",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "package",
+     null,
+     "front door",
+     null
+    ],
+    [
+     "person",
+     "light",
+     "front door",
+     null
+    ]
+   ],
+   "exact": false,
+   "flagged_unparsed": false,
+   "silent_error": true
+  },
+  {
+   "category": "realistic captions",
+   "text": "A dark-colored sedan slowly passes the entrance",
+   "truth": [
+    [
+     "car",
+     null,
+     "main gate",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "car",
+     "dark",
+     "main gate",
+     "walking"
+    ]
+   ],
+   "exact": false,
+   "flagged_unparsed": false,
+   "silent_error": true
+  },
+  {
+   "category": "realistic captions",
+   "text": "Blue pickup and a white van both parked near the garage",
+   "truth": [
+    [
+     "truck",
+     "blue",
+     "garage",
+     "parked"
+    ],
+    [
+     "van",
+     "white",
+     "garage",
+     "parked"
+    ]
+   ],
+   "predicted": [
+    [
+     "truck",
+     "blue",
+     "garage",
+     null
+    ],
+    [
+     "van",
+     "white",
+     "garage",
+     "parked"
+    ]
+   ],
+   "exact": false,
+   "flagged_unparsed": false,
+   "silent_error": true
+  },
+  {
+   "category": "realistic captions",
+   "text": "The blue truck from earlier is back at the main gate",
+   "truth": [
+    [
+     "truck",
+     "blue",
+     "main gate",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "truck",
+     "blue",
+     "main gate",
+     null
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "realistic captions",
+   "text": "A grey Honda Civic entering the driveway slowly",
+   "truth": [
+    [
+     "car",
+     "grey",
+     "driveway",
+     "enters"
+    ]
+   ],
+   "predicted": [
+    [
+     "car",
+     "grey",
+     "driveway",
+     "enters"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "realistic captions",
+   "text": "An unfamiliar white van circling the property",
+   "truth": [
+    [
+     "van",
+     "white",
+     null,
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "van",
+     "white",
+     null,
+     null
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "realistic captions",
+   "text": "A man wearing a mask is at the front gate",
+   "truth": [
+    [
+     "person",
+     null,
+     "main gate",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "person",
+     null,
+     "main gate",
+     null
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "realistic captions",
+   "text": "Truck at gate then truck at garage",
+   "truth": [
+    [
+     "truck",
+     null,
+     "main gate",
+     null
+    ],
+    [
+     "truck",
+     null,
+     "garage",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "truck",
+     null,
+     "garage",
+     null
+    ],
+    [
+     "truck",
+     null,
+     "main gate",
+     null
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "realistic captions",
+   "text": "Motion detected near the garage, shape unclear",
+   "truth": [],
+   "predicted": [],
+   "exact": true,
+   "flagged_unparsed": true,
+   "silent_error": false
+  },
+  {
+   "category": "realistic captions",
+   "text": "The driveway has three cars parked",
+   "truth": [
+    [
+     "car",
+     null,
+     "driveway",
+     "parked"
+    ]
+   ],
+   "predicted": [
+    [
+     "car",
+     null,
+     "driveway",
+     "parked"
+    ]
+   ],
+   "exact": true,
+   "flagged_unparsed": false,
+   "silent_error": false
+  },
+  {
+   "category": "realistic captions",
+   "text": "Someone left a package at the gate",
+   "truth": [
+    [
+     "package",
+     null,
+     "main gate",
+     null
+    ]
+   ],
+   "predicted": [
+    [
+     "package",
+     null,
+     "main gate",
+     "exits"
+    ]
+   ],
+   "exact": false,
+   "flagged_unparsed": false,
+   "silent_error": true
+  }
+ ]
+}

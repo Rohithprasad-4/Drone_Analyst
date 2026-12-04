@@ -1,0 +1,133 @@
+{
+ "name": "daytime_passerby",
+ "title": "Passer-by and delivery in daylight (no alert expected)",
+ "description": "A person walks along the street and a delivery man spends 30 s at the front door. Neither should alert.",
+ "config": {},
+ "telemetry": [
+  {
+   "time": "10:59:30",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 100.0
+  },
+  {
+   "time": "11:00:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 100.0
+  },
+  {
+   "time": "11:00:30",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 99.5
+  },
+  {
+   "time": "11:01:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 99.0
+  },
+  {
+   "time": "11:01:30",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 98.5
+  },
+  {
+   "time": "11:02:00",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 98.0
+  },
+  {
+   "time": "11:02:30",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 97.5
+  },
+  {
+   "time": "11:03:00",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 97.0
+  },
+  {
+   "time": "11:03:30",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 96.5
+  },
+  {
+   "time": "11:04:00",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 96.0
+  },
+  {
+   "time": "11:04:30",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 95.5
+  },
+  {
+   "time": "11:05:00",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 95.0
+  },
+  {
+   "time": "11:05:30",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 94.5
+  },
+  {
+   "time": "11:06:00",
+   "location": "backyard",
+   "altitude": 30,
+   "battery": 94.0
+  },
+  {
+   "time": "11:06:30",
+   "location": "backyard",
+   "altitude": 30,
+   "battery": 93.5
+  },
+  {
+   "time": "11:07:00",
+   "location": "backyard",
+   "altitude": 30,
+   "battery": 93.0
+  },
+  {
+   "time": "11:07:30",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 93.0
+  }
+ ],
+ "frames": [
+  {
+   "time": "11:00:00",
+   "text": "Person walking along the street"
+  },
+  {
+   "time": "11:00:20",
+   "text": "Person walking along the street"
+  },
+  {
+   "time": "11:05:00",
+   "text": "Delivery man carrying a package to the front door"
+  },
+  {
+   "time": "11:05:30",
+   "text": "Delivery man at the front door"
+  },
+  {
+   "time": "11:06:30",
+   "text": "Package at the front door"
+  }
+ ],
+ "expected": []
+}

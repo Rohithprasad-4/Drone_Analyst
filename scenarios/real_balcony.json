@@ -1,0 +1,176 @@
+{
+ "name": "real_balcony",
+ "title": "Hooded person on a balcony at night",
+ "description": "Real CCTV clip, analysed by a local object detector (YOLOv8n). A person moves along a balcony railing. The detector finds the person and where they are; it cannot tell that they are climbing. The clip's timeline is placed at 23:40.",
+ "source": "video",
+ "config": {
+  "loiter_seconds": 10
+ },
+ "telemetry": [
+  {
+   "time": "23:39:30",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 100.0
+  },
+  {
+   "time": "23:40:00",
+   "location": "patio",
+   "altitude": 30,
+   "battery": 100.0
+  },
+  {
+   "time": "23:40:05",
+   "location": "fence line",
+   "altitude": 30,
+   "battery": 99.9
+  },
+  {
+   "time": "23:40:10",
+   "location": "patio",
+   "altitude": 30,
+   "battery": 99.8
+  },
+  {
+   "time": "23:40:15",
+   "location": "patio",
+   "altitude": 30,
+   "battery": 99.8
+  },
+  {
+   "time": "23:40:20",
+   "location": "patio",
+   "altitude": 30,
+   "battery": 99.7
+  },
+  {
+   "time": "23:40:25",
+   "location": "patio",
+   "altitude": 30,
+   "battery": 99.6
+  },
+  {
+   "time": "23:40:26",
+   "location": "patio",
+   "altitude": 30,
+   "battery": 99.6
+  },
+  {
+   "time": "23:40:56",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 99.6
+  }
+ ],
+ "frames": [
+  {
+   "time": "23:40:00",
+   "text": "Patio empty"
+  },
+  {
+   "time": "23:40:01",
+   "text": "Patio empty"
+  },
+  {
+   "time": "23:40:02",
+   "text": "Patio empty"
+  },
+  {
+   "time": "23:40:03",
+   "text": "Patio empty"
+  },
+  {
+   "time": "23:40:04",
+   "text": "Patio empty"
+  },
+  {
+   "time": "23:40:05",
+   "text": "Person near the fence line"
+  },
+  {
+   "time": "23:40:06",
+   "text": "Person walking near the fence line"
+  },
+  {
+   "time": "23:40:07",
+   "text": "Person walking near the fence line"
+  },
+  {
+   "time": "23:40:08",
+   "text": "Person walking near the fence line"
+  },
+  {
+   "time": "23:40:09",
+   "text": "Person walking near the patio"
+  },
+  {
+   "time": "23:40:10",
+   "text": "Person walking near the patio"
+  },
+  {
+   "time": "23:40:11",
+   "text": "Person walking near the patio"
+  },
+  {
+   "time": "23:40:12",
+   "text": "Patio empty"
+  },
+  {
+   "time": "23:40:13",
+   "text": "Patio empty"
+  },
+  {
+   "time": "23:40:14",
+   "text": "Person near the patio"
+  },
+  {
+   "time": "23:40:15",
+   "text": "Person walking near the patio"
+  },
+  {
+   "time": "23:40:16",
+   "text": "Person walking near the patio"
+  },
+  {
+   "time": "23:40:17",
+   "text": "Person walking near the patio"
+  },
+  {
+   "time": "23:40:18",
+   "text": "Person walking near the patio"
+  },
+  {
+   "time": "23:40:19",
+   "text": "Patio empty"
+  },
+  {
+   "time": "23:40:20",
+   "text": "Person near the patio"
+  },
+  {
+   "time": "23:40:21",
+   "text": "Person walking near the patio"
+  },
+  {
+   "time": "23:40:22",
+   "text": "Person walking near the patio"
+  },
+  {
+   "time": "23:40:23",
+   "text": "Person walking near the patio"
+  },
+  {
+   "time": "23:40:24",
+   "text": "Person standing near the patio"
+  },
+  {
+   "time": "23:40:25",
+   "text": "Patio empty"
+  },
+  {
+   "time": "23:40:26",
+   "text": "Patio empty"
+  }
+ ],
+ "expected": []
+}

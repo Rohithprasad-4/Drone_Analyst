@@ -1,0 +1,29 @@
+[
+ {
+  "clip": "real_parking_garage",
+  "seconds": 15,
+  "frames": 16,
+  "person_detections": 12,
+  "vehicle_detections": 16,
+  "mean_confidence": 0.756,
+  "frames_with_detections": 16
+ },
+ {
+  "clip": "real_factory_entrance",
+  "seconds": 14,
+  "frames": 15,
+  "person_detections": 12,
+  "vehicle_detections": 0,
+  "mean_confidence": 0.63,
+  "frames_with_detections": 12
+ },
+ {
+  "clip": "real_balcony",
+  "seconds": 26,
+  "frames": 27,
+  "person_detections": 17,
+  "vehicle_detections": 0,
+  "mean_confidence": 0.706,
+  "frames_with_detections": 17
+ }
+]

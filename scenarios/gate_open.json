@@ -1,0 +1,132 @@
+{
+ "name": "gate_open",
+ "title": "Side gate left open",
+ "description": "An open gate is normal at noon and an alert at 23:30.",
+ "config": {},
+ "telemetry": [
+  {
+   "time": "11:59:30",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 100.0
+  },
+  {
+   "time": "12:00:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 100.0
+  },
+  {
+   "time": "12:00:30",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 99.5
+  },
+  {
+   "time": "12:01:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 99.0
+  },
+  {
+   "time": "12:01:30",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 98.5
+  },
+  {
+   "time": "12:02:00",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 98.0
+  },
+  {
+   "time": "12:02:30",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 97.5
+  },
+  {
+   "time": "12:03:00",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 97.0
+  },
+  {
+   "time": "12:03:30",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 97.0
+  },
+  {
+   "time": "23:29:30",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 100.0
+  },
+  {
+   "time": "23:30:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 100.0
+  },
+  {
+   "time": "23:30:30",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 99.5
+  },
+  {
+   "time": "23:31:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 99.0
+  },
+  {
+   "time": "23:31:30",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 98.5
+  },
+  {
+   "time": "23:32:00",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 98.0
+  },
+  {
+   "time": "23:32:30",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 97.5
+  },
+  {
+   "time": "23:33:00",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 97.0
+  },
+  {
+   "time": "23:33:30",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 97.0
+  }
+ ],
+ "frames": [
+  {
+   "time": "12:01:00",
+   "text": "The side gate is left open"
+  },
+  {
+   "time": "23:31:00",
+   "text": "The side gate is left open"
+  }
+ ],
+ "expected": [
+  {
+   "rule": "gate_open_night",
+   "time": "23:31"
+  }
+ ]
+}

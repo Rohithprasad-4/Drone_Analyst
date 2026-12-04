@@ -1,0 +1,102 @@
+{
+ "name": "restricted_zone",
+ "title": "Person at the back door in daylight",
+ "description": "A restricted zone alerts at any time of day, unlike the night rule.",
+ "config": {},
+ "telemetry": [
+  {
+   "time": "13:57:30",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 100.0
+  },
+  {
+   "time": "13:58:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 100.0
+  },
+  {
+   "time": "13:58:30",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 99.5
+  },
+  {
+   "time": "13:59:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 99.0
+  },
+  {
+   "time": "13:59:30",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 98.5
+  },
+  {
+   "time": "14:00:00",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 98.0
+  },
+  {
+   "time": "14:00:30",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 97.5
+  },
+  {
+   "time": "14:01:00",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 97.0
+  },
+  {
+   "time": "14:01:30",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 96.5
+  },
+  {
+   "time": "14:02:00",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 96.0
+  },
+  {
+   "time": "14:02:30",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 95.5
+  },
+  {
+   "time": "14:03:00",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 95.0
+  },
+  {
+   "time": "14:03:30",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 95.0
+  }
+ ],
+ "frames": [
+  {
+   "time": "14:00:00",
+   "text": "A person near the back door"
+  },
+  {
+   "time": "14:00:30",
+   "text": "A person near the back door"
+  }
+ ],
+ "expected": [
+  {
+   "rule": "restricted_zone",
+   "time": "14:00"
+  }
+ ]
+}

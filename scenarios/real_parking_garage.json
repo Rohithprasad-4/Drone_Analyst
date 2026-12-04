@@ -1,0 +1,120 @@
+{
+ "name": "real_parking_garage",
+ "title": "Person approaches a parked car in a garage",
+ "description": "Real CCTV clip, analysed by a local object detector (YOLOv8n). A person walks up to a parked car and stays beside it. The clip's timeline is placed at 02:10 for the simulation.",
+ "source": "video",
+ "config": {
+  "loiter_seconds": 8
+ },
+ "telemetry": [
+  {
+   "time": "02:09:30",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 100.0
+  },
+  {
+   "time": "02:10:00",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 100.0
+  },
+  {
+   "time": "02:10:05",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 99.9
+  },
+  {
+   "time": "02:10:10",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 99.8
+  },
+  {
+   "time": "02:10:15",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 99.8
+  },
+  {
+   "time": "02:10:15",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 99.8
+  },
+  {
+   "time": "02:10:45",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 99.8
+  }
+ ],
+ "frames": [
+  {
+   "time": "02:10:00",
+   "text": "Black car parked at the garage"
+  },
+  {
+   "time": "02:10:01",
+   "text": "Black car parked at the garage. Person near the driveway"
+  },
+  {
+   "time": "02:10:02",
+   "text": "Black car parked at the garage. Person walking near the driveway"
+  },
+  {
+   "time": "02:10:03",
+   "text": "Black car parked at the garage. Person walking near the driveway"
+  },
+  {
+   "time": "02:10:04",
+   "text": "Black car parked at the garage. Person walking near the driveway"
+  },
+  {
+   "time": "02:10:05",
+   "text": "Black car parked at the garage. Person walking near the garage"
+  },
+  {
+   "time": "02:10:06",
+   "text": "Black car parked at the garage"
+  },
+  {
+   "time": "02:10:07",
+   "text": "Black car parked at the garage"
+  },
+  {
+   "time": "02:10:08",
+   "text": "Black car parked at the garage"
+  },
+  {
+   "time": "02:10:09",
+   "text": "Black car parked at the garage. Person near the garage"
+  },
+  {
+   "time": "02:10:10",
+   "text": "Black car parked at the garage. Person walking near the garage"
+  },
+  {
+   "time": "02:10:11",
+   "text": "Black car parked at the garage. Person standing near the garage"
+  },
+  {
+   "time": "02:10:12",
+   "text": "Black car parked at the garage. Person standing near the garage"
+  },
+  {
+   "time": "02:10:13",
+   "text": "Black car parked at the garage. Person walking near the garage"
+  },
+  {
+   "time": "02:10:14",
+   "text": "Black car parked at the garage. Person standing near the garage"
+  },
+  {
+   "time": "02:10:15",
+   "text": "Black car parked at the garage. Person walking near the garage"
+  }
+ ],
+ "expected": []
+}

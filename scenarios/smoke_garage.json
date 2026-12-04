@@ -1,0 +1,142 @@
+{
+ "name": "smoke_garage",
+ "title": "Smoke near the garage",
+ "description": "Smoke is visible for two consecutive frames; one alert, not two.",
+ "config": {},
+ "telemetry": [
+  {
+   "time": "14:17:30",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 100.0
+  },
+  {
+   "time": "14:18:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 100.0
+  },
+  {
+   "time": "14:18:30",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 99.5
+  },
+  {
+   "time": "14:19:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 99.0
+  },
+  {
+   "time": "14:19:30",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 98.5
+  },
+  {
+   "time": "14:20:00",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 98.0
+  },
+  {
+   "time": "14:20:30",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 97.5
+  },
+  {
+   "time": "14:21:00",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 97.0
+  },
+  {
+   "time": "14:21:30",
+   "location": "driveway",
+   "altitude": 30,
+   "battery": 96.5
+  },
+  {
+   "time": "14:22:00",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 96.0
+  },
+  {
+   "time": "14:22:30",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 95.5
+  },
+  {
+   "time": "14:23:00",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 95.0
+  },
+  {
+   "time": "14:23:30",
+   "location": "garage",
+   "altitude": 30,
+   "battery": 94.5
+  },
+  {
+   "time": "14:24:00",
+   "location": "backyard",
+   "altitude": 30,
+   "battery": 94.0
+  },
+  {
+   "time": "14:24:30",
+   "location": "backyard",
+   "altitude": 30,
+   "battery": 93.5
+  },
+  {
+   "time": "14:25:00",
+   "location": "backyard",
+   "altitude": 30,
+   "battery": 93.0
+  },
+  {
+   "time": "14:25:30",
+   "location": "backyard",
+   "altitude": 30,
+   "battery": 92.5
+  },
+  {
+   "time": "14:26:00",
+   "location": "main gate",
+   "altitude": 30,
+   "battery": 92.0
+  },
+  {
+   "time": "14:26:30",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 92.0
+  }
+ ],
+ "frames": [
+  {
+   "time": "14:20:00",
+   "text": "Smoke rising near the garage"
+  },
+  {
+   "time": "14:21:00",
+   "text": "Smoke still rising near the garage"
+  },
+  {
+   "time": "14:25:00",
+   "text": "Garage clear"
+  }
+ ],
+ "expected": [
+  {
+   "rule": "fire_or_smoke",
+   "time": "14:20"
+  }
+ ]
+}

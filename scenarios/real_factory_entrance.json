@@ -1,0 +1,108 @@
+{
+ "name": "real_factory_entrance",
+ "title": "Person enters a factory through the roller door",
+ "description": "Real CCTV clip, analysed by a local object detector (YOLOv8n). A person walks in through the loading door in the morning.",
+ "source": "video",
+ "config": {},
+ "telemetry": [
+  {
+   "time": "09:29:30",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 100.0
+  },
+  {
+   "time": "09:30:00",
+   "location": "warehouse",
+   "altitude": 30,
+   "battery": 100.0
+  },
+  {
+   "time": "09:30:05",
+   "location": "loading dock",
+   "altitude": 30,
+   "battery": 99.9
+  },
+  {
+   "time": "09:30:10",
+   "location": "loading dock",
+   "altitude": 30,
+   "battery": 99.8
+  },
+  {
+   "time": "09:30:14",
+   "location": "loading dock",
+   "altitude": 30,
+   "battery": 99.8
+  },
+  {
+   "time": "09:30:44",
+   "location": "dock",
+   "altitude": 0,
+   "battery": 99.8
+  }
+ ],
+ "frames": [
+  {
+   "time": "09:30:00",
+   "text": "Warehouse empty"
+  },
+  {
+   "time": "09:30:01",
+   "text": "Warehouse empty"
+  },
+  {
+   "time": "09:30:02",
+   "text": "Person near the loading dock"
+  },
+  {
+   "time": "09:30:03",
+   "text": "Person walking near the loading dock"
+  },
+  {
+   "time": "09:30:04",
+   "text": "Person walking near the loading dock"
+  },
+  {
+   "time": "09:30:05",
+   "text": "Person walking near the loading dock"
+  },
+  {
+   "time": "09:30:06",
+   "text": "Person walking near the loading dock"
+  },
+  {
+   "time": "09:30:07",
+   "text": "Person walking near the loading dock"
+  },
+  {
+   "time": "09:30:08",
+   "text": "Warehouse empty"
+  },
+  {
+   "time": "09:30:09",
+   "text": "Person near the loading dock"
+  },
+  {
+   "time": "09:30:10",
+   "text": "Person standing near the loading dock"
+  },
+  {
+   "time": "09:30:11",
+   "text": "Person standing near the loading dock"
+  },
+  {
+   "time": "09:30:12",
+   "text": "Person walking near the loading dock"
+  },
+  {
+   "time": "09:30:13",
+   "text": "Person walking near the warehouse"
+  },
+  {
+   "time": "09:30:14",
+   "text": "Person walking near the loading dock"
+  }
+ ],
+ "expected": []
+}

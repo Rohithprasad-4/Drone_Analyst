@@ -1,0 +1,220 @@
+{
+ "summary": {
+  "expected_alerts": 25,
+  "with_memory": {
+   "matched": 25,
+   "missing": 0,
+   "unexpected": 0
+  },
+  "no_memory": {
+   "matched": 21,
+   "missing": 4,
+   "unexpected": 10
+  }
+ },
+ "per_scenario": [
+  {
+   "scenario": "daytime_passerby",
+   "expected": 0,
+   "with_memory": {
+    "matched": 0,
+    "missing": 0,
+    "unexpected": 0
+   },
+   "no_memory": {
+    "matched": 0,
+    "missing": 0,
+    "unexpected": 0,
+    "missing_rules": [],
+    "unexpected_rules": []
+   }
+  },
+  {
+   "scenario": "full_day",
+   "expected": 10,
+   "with_memory": {
+    "matched": 10,
+    "missing": 0,
+    "unexpected": 0
+   },
+   "no_memory": {
+    "matched": 8,
+    "missing": 2,
+    "unexpected": 5,
+    "missing_rules": [
+     "loitering",
+     "repeat_vehicle"
+    ],
+    "unexpected_rules": [
+     "fire_or_smoke",
+     "night_presence",
+     "restricted_zone"
+    ]
+   }
+  },
+  {
+   "scenario": "gate_open",
+   "expected": 1,
+   "with_memory": {
+    "matched": 1,
+    "missing": 0,
+    "unexpected": 0
+   },
+   "no_memory": {
+    "matched": 1,
+    "missing": 0,
+    "unexpected": 0,
+    "missing_rules": [],
+    "unexpected_rules": []
+   }
+  },
+  {
+   "scenario": "midnight_loiter",
+   "expected": 2,
+   "with_memory": {
+    "matched": 2,
+    "missing": 0,
+    "unexpected": 0
+   },
+   "no_memory": {
+    "matched": 1,
+    "missing": 1,
+    "unexpected": 3,
+    "missing_rules": [
+     "loitering"
+    ],
+    "unexpected_rules": [
+     "night_presence"
+    ]
+   }
+  },
+  {
+   "scenario": "night_climbing",
+   "expected": 4,
+   "with_memory": {
+    "matched": 4,
+    "missing": 0,
+    "unexpected": 0
+   },
+   "no_memory": {
+    "matched": 4,
+    "missing": 0,
+    "unexpected": 0,
+    "missing_rules": [],
+    "unexpected_rules": []
+   }
+  },
+  {
+   "scenario": "person_down",
+   "expected": 1,
+   "with_memory": {
+    "matched": 1,
+    "missing": 0,
+    "unexpected": 0
+   },
+   "no_memory": {
+    "matched": 1,
+    "missing": 0,
+    "unexpected": 0,
+    "missing_rules": [],
+    "unexpected_rules": []
+   }
+  },
+  {
+   "scenario": "repeat_truck",
+   "expected": 1,
+   "with_memory": {
+    "matched": 1,
+    "missing": 0,
+    "unexpected": 0
+   },
+   "no_memory": {
+    "matched": 0,
+    "missing": 1,
+    "unexpected": 0,
+    "missing_rules": [
+     "repeat_vehicle"
+    ],
+    "unexpected_rules": []
+   }
+  },
+  {
+   "scenario": "resident_vehicle",
+   "expected": 0,
+   "with_memory": {
+    "matched": 0,
+    "missing": 0,
+    "unexpected": 0
+   },
+   "no_memory": {
+    "matched": 0,
+    "missing": 0,
+    "unexpected": 0,
+    "missing_rules": [],
+    "unexpected_rules": []
+   }
+  },
+  {
+   "scenario": "restricted_zone",
+   "expected": 1,
+   "with_memory": {
+    "matched": 1,
+    "missing": 0,
+    "unexpected": 0
+   },
+   "no_memory": {
+    "matched": 1,
+    "missing": 0,
+    "unexpected": 1,
+    "missing_rules": [],
+    "unexpected_rules": [
+     "restricted_zone"
+    ]
+   }
+  },
+  {
+   "scenario": "smoke_garage",
+   "expected": 1,
+   "with_memory": {
+    "matched": 1,
+    "missing": 0,
+    "unexpected": 0
+   },
+   "no_memory": {
+    "matched": 1,
+    "missing": 0,
+    "unexpected": 1,
+    "missing_rules": [],
+    "unexpected_rules": [
+     "fire_or_smoke"
+    ]
+   }
+  },
+  {
+   "scenario": "telemetry_faults",
+   "expected": 4,
+   "with_memory": {
+    "matched": 4,
+    "missing": 0,
+    "unexpected": 0
+   },
+   "no_memory": {
+    "matched": 4,
+    "missing": 0,
+    "unexpected": 0,
+    "missing_rules": [],
+    "unexpected_rules": []
+   }
+  }
+ ],
+ "answers": {
+  "with_memory": {
+   "how many times did the blue truck enter?": "Blue Ford F150 came 2 times: 08:15-08:40 (main gate -> garage -> driveway); 15:40-15:50 (main gate -> garage -> driveway).",
+   "how many trucks were there?": "1 distinct: Blue Ford F150."
+  },
+  "no_memory": {
+   "how many times did the blue truck enter?": "Blue Ford F150 came 1 time: 08:15 (main gate). Blue Ford F150 came 1 time: 08:16 (garage). Blue Ford F150 came 1 time: 08:25 (garage). Blue Ford F150 came 1 time: 08:40 (driveway). Blue Ford F150 came 1 time: 15:40 (main gate). Blue Ford F150 came 1 time: 15:42 (garage). Blue Ford F150 came 1 time: 15:50 (driveway).",
+   "how many trucks were there?": "7 distinct: Blue Ford F150; Blue Ford F150; Blue Ford F150; Blue Ford F150; Blue Ford F150; Blue Ford F150; Blue Ford F150."
+  }
+ }
+}

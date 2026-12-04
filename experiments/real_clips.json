@@ -1,0 +1,38 @@
+[
+  {
+    "file": "clips/parking_garage.mp4",
+    "name": "real_parking_garage",
+    "title": "Person approaches a parked car in a garage",
+    "description": "Real CCTV clip, analysed by a local object detector (YOLOv8n). A person walks up to a parked car and stays beside it. The clip's timeline is placed at 02:10 for the simulation.",
+    "start": "02:10:00",
+    "default_zone": "garage",
+    "zones": [[0.6, 1.0, 0.0, 1.0, "driveway"]],
+    "min_vehicle_area": 0.05,
+    "color": true,
+    "config": {"loiter_seconds": 8}
+  },
+  {
+    "file": "clips/factory_entrance.webm",
+    "name": "real_factory_entrance",
+    "title": "Person enters a factory through the roller door",
+    "description": "Real CCTV clip, analysed by a local object detector (YOLOv8n). A person walks in through the loading door in the morning.",
+    "start": "09:30:00",
+    "default_zone": "warehouse",
+    "zones": [[0.0, 1.0, 0.0, 0.35, "loading dock"]],
+    "min_vehicle_area": 0.05,
+    "color": false,
+    "config": {}
+  },
+  {
+    "file": "clips/balcony.webm",
+    "name": "real_balcony",
+    "title": "Hooded person on a balcony at night",
+    "description": "Real CCTV clip, analysed by a local object detector (YOLOv8n). A person moves along a balcony railing. The detector finds the person and where they are; it cannot tell that they are climbing. The clip's timeline is placed at 23:40.",
+    "start": "23:40:00",
+    "default_zone": "patio",
+    "zones": [[0.0, 0.35, 0.0, 1.0, "fence line"]],
+    "min_vehicle_area": 0.05,
+    "color": false,
+    "config": {"loiter_seconds": 10}
+  }
+]

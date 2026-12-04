@@ -1,0 +1,92 @@
+{
+ "environment": {
+  "python": "3.13.18",
+  "cpus": 2,
+  "machine": "x86_64"
+ },
+ "frames_total": 604800,
+ "days": 7,
+ "keyframes": {
+  "all_frames": 604800,
+  "changed_only": 2198,
+  "changed_plus_30s_heartbeat": 6279,
+  "reduction_vs_all_%": 98.96,
+  "per_day_with_heartbeat": 897,
+  "selection_seconds": 0.49
+ },
+ "day1_alerts_by_rule": {
+  "all_frames": {
+   "loitering": 21,
+   "night_presence": 13,
+   "repeat_vehicle": 7
+  },
+  "keyframes_with_heartbeat": {
+   "loitering": 21,
+   "night_presence": 13,
+   "repeat_vehicle": 7
+  },
+  "keyframes_no_heartbeat": {
+   "loitering": 3,
+   "night_presence": 14,
+   "repeat_vehicle": 7
+  }
+ },
+ "day1_pipeline_seconds": {
+  "all_86400_frames": 1.26,
+  "keyframes_with_heartbeat": 0.093,
+  "speedup_x": 13.5
+ },
+ "parser_frames_per_second_uncached": 148794,
+ "index": {
+  "all_frames": {
+   "rows": 604800,
+   "build_seconds": 3.8,
+   "db_mb": 97.5,
+   "queries": {
+    "by_time (1 hour)": {
+     "ms": 10.63,
+     "rows": 3601
+    },
+    "by_object('truck')": {
+     "ms": 136.06,
+     "rows": 40028
+    },
+    "by_object('person at the main gate')": {
+     "ms": 35.66,
+     "rows": 11682
+    },
+    "search('smoke garage')": {
+     "ms": 0.26,
+     "rows": 164
+    }
+   }
+  },
+  "keyframes_with_heartbeat": {
+   "rows": 6279,
+   "build_seconds": 0.1,
+   "db_mb": 2.4,
+   "queries": {
+    "by_time (1 hour)": {
+     "ms": 0.23,
+     "rows": 60
+    },
+    "by_object('truck')": {
+     "ms": 7.95,
+     "rows": 1709
+    },
+    "by_object('person at the main gate')": {
+     "ms": 1.42,
+     "rows": 449
+    },
+    "search('smoke garage')": {
+     "ms": 0.11,
+     "rows": 12
+    }
+   }
+  }
+ },
+ "no_index_scan_ms": {
+  "time window": 16.7,
+  "smoke AND garage": 25.1
+ }
+}
