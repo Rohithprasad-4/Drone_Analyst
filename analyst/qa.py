@@ -56,7 +56,7 @@ def summary_sentence(a: Analysis) -> str:
         alert_text = f"raised {len(a.alerts)} alert{'s' if len(a.alerts) > 1 else ''} ({', '.join(order)})"
     else:
         alert_text = "raised no alerts"
-    return (f"From {fmt_clock(a.start_t)} to {fmt_clock(a.end_t)} the agent processed {s['frames']} frames, "
+    return (f"From {fmt_clock(a.start_t)} to {fmt_clock(a.end_t)} the agent processed {s['frames']} frame{'s' if s['frames'] != 1 else ''}, "
             f"tracked {tracked}{extra}, and {alert_text}.")
 
 

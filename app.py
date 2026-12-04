@@ -187,6 +187,12 @@ with top_l:
     st.markdown(f'<div class="rtitle">{esc(title)}</div><div class="rdesc">{esc(desc)}</div>', unsafe_allow_html=True)
 top_r.button(f"Change {THING.lower()}", width="stretch", on_click=go, args=("pick",))
 
+from pathlib import Path
+_clip = next((f for f in Path(__file__).parent.joinpath("media").glob(f"{choice}.*")), None) if choice != CUSTOM else None
+if _clip is not None:
+    with st.expander("Watch the source clip the detector read", expanded=False):
+        st.video(str(_clip))
+
 stats_box = st.container()          # filled in once the analysis (and replay position) are known
 summary_box = st.container()
 left, right = st.columns([3, 1], gap="large")
