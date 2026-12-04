@@ -67,6 +67,7 @@ class Analyst:
     def run(self, telemetry: list[TelemetryPoint], frames: list[RawFrame]) -> Analysis:
         cfg = self.cfg
         tracker, rules = self._tracker_factory(cfg), RuleEngine(cfg)
+        rules.entities = tracker.entities
         events = sorted([(p.t, 0, i, p) for i, p in enumerate(telemetry)] +
                         [(f.t, 1, i, f) for i, f in enumerate(frames)], key=lambda x: x[:3])
         records: list[FrameRecord] = []

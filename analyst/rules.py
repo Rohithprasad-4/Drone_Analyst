@@ -22,6 +22,7 @@ class RuleEngine:
         self._last_telemetry: TelemetryPoint | None = None
         self._battery_level: str | None = None
         self._altitude_state: str | None = None
+        self.entities: dict = {}            # set by the pipeline; lets a rule see other subjects on site
 
     # ------------------------------------------------------------------ helpers
     def _emit(self, key: tuple, **kw) -> Alert | None:
@@ -68,6 +69,21 @@ class RuleEngine:
                     recommendation="Keep the drone on station, capture a close-up, and ask security to check."
                     if night else "Keep watching; ask security to check if it continues.",
                     zone=det.zone, frame_ids=tuple(v.frame_ids[-3:]), entity_id=e.entity_id))
+
+            car = next((x for x in self.entities.values() if x.kind == "vehicle" and x.visits
+                        and obs.t - x.last_seen <= 10 and x.visits[-1].zone == det.zone
+                        and not self._known_vehicle(x)), None)
+            if car is not None and dwell >= max(threshold // 2, 5) and not obs.new_visit:
+                new.append(self._emit(
+                    ("near_vehicle", v.visit_id, car.entity_id), rule="person_at_vehicle",
+                    severity="high" if night else "medium", t=obs.t,
+                    title=f"Person lingering beside a parked {car.name()}, {clock}.",
+                    details=f"{who} has stayed beside the parked {car.name()} at {zone} for {dwell} s, "
+                            f"first seen {fmt_clock(v.zone_since, True)}. The vehicle is not on the known list.",
+                    recommendation="Possible tampering or theft: check the owner is present, "
+                                   "keep the drone on the vehicle and call security.",
+                    zone=det.zone, frame_ids=tuple(v.frame_ids[-3:]) + (car.visits[-1].frame_ids[-1],),
+                    entity_id=e.entity_id))
 
             if det.zone in cfg.restricted_zones and (obs.new_visit or obs.zone_changed):
                 new.append(self._emit(

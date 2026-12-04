@@ -107,3 +107,17 @@ def test_repeat_vehicle_alerts_once_not_on_every_later_visit(run):
     frames = "\n".join(f"{h:02d}:00 Blue Ford F150 enters the driveway\n{h:02d}:05 Blue Ford F150 leaving the driveway"
                        for h in (8, 10, 12, 14))
     assert names(run(frames)) == ["repeat_vehicle"]
+
+
+def test_person_beside_parked_vehicle_is_flagged_with_the_vehicle_named(run):
+    a = run("02:00:00 Black car parked at the garage\n"
+            "02:00:05 Black car parked at the garage. Person standing near the garage\n"
+            "02:00:20 Black car parked at the garage. Person standing near the garage\n"
+            "02:00:40 Black car parked at the garage. Person standing near the garage")
+    hit = [x for x in a.alerts if x.rule == "person_at_vehicle"]
+    assert len(hit) == 1 and "Black car" in hit[0].title
+
+
+def test_person_alone_does_not_raise_vehicle_alert(run):
+    a = run("02:00:05 Person standing near the garage\n02:00:40 Person standing near the garage")
+    assert "person_at_vehicle" not in names(a)
